@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day08C#\\Day08Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8D231EEC-B48A-45FF-8374-D072B7C9F715}|Day08\\Day08.csproj|d:\\.net developer\\assignment\\assignmen_c#\\day08c#\\day08solution\\day08\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D231EEC-B48A-45FF-8374-D072B7C9F715}|Day08\\Day08.csproj|solutionrelative:day08\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D231EEC-B48A-45FF-8374-D072B7C9F715}|Day08\\Day08.csproj|d:\\.net developer\\assignment\\assignmen_c#\\day08c#\\day08solution\\day08\\part02\\shapefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D231EEC-B48A-45FF-8374-D072B7C9F715}|Day08\\Day08.csproj|solutionrelative:day08\\part02\\shapefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D231EEC-B48A-45FF-8374-D072B7C9F715}|Day08\\Day08.csproj|d:\\.net developer\\assignment\\assignmen_c#\\day08c#\\day08solution\\day08\\part02\\geometricshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D231EEC-B48A-45FF-8374-D072B7C9F715}|Day08\\Day08.csproj|solutionrelative:day08\\part02\\geometricshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ShapeFactory.cs",
+              "DocumentMoniker": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day08C#\\Day08Solution\\Day08\\Part02\\ShapeFactory.cs",
+              "RelativeDocumentMoniker": "Day08\\Part02\\ShapeFactory.cs",
+              "ToolTip": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day08C#\\Day08Solution\\Day08\\Part02\\ShapeFactory.cs",
+              "RelativeToolTip": "Day08\\Part02\\ShapeFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T01:18:02.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GeometricShape.cs",
+              "DocumentMoniker": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day08C#\\Day08Solution\\Day08\\Part02\\GeometricShape.cs",
+              "RelativeDocumentMoniker": "Day08\\Part02\\GeometricShape.cs",
+              "ToolTip": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day08C#\\Day08Solution\\Day08\\Part02\\GeometricShape.cs",
+              "RelativeToolTip": "Day08\\Part02\\GeometricShape.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAACYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T23:00:06.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day08C#\\Day08Solution\\Day08\\Program.cs",
+              "RelativeDocumentMoniker": "Day08\\Program.cs",
+              "ToolTip": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day08C#\\Day08Solution\\Day08\\Program.cs",
+              "RelativeToolTip": "Day08\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T22:30:29.745Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

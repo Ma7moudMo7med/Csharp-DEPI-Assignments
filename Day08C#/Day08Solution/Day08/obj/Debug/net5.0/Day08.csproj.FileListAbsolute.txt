@@ -1,0 +1,15 @@
+D:\.Net Developer\Assignment\Assignmen_C#\Day08Solution\Day08\obj\Debug\net5.0\Day08.GeneratedMSBuildEditorConfig.editorconfig
+D:\.Net Developer\Assignment\Assignmen_C#\Day08Solution\Day08\obj\Debug\net5.0\Day08.AssemblyInfoInputs.cache
+D:\.Net Developer\Assignment\Assignmen_C#\Day08Solution\Day08\obj\Debug\net5.0\Day08.AssemblyInfo.cs
+D:\.Net Developer\Assignment\Assignmen_C#\Day08Solution\Day08\obj\Debug\net5.0\Day08.csproj.CoreCompileInputs.cache
+D:\.Net Developer\Assignment\Assignmen_C#\Day08Solution\Day08\bin\Debug\net5.0\Day08.exe
+D:\.Net Developer\Assignment\Assignmen_C#\Day08Solution\Day08\bin\Debug\net5.0\Day08.deps.json
+D:\.Net Developer\Assignment\Assignmen_C#\Day08Solution\Day08\bin\Debug\net5.0\Day08.runtimeconfig.json
+D:\.Net Developer\Assignment\Assignmen_C#\Day08Solution\Day08\bin\Debug\net5.0\Day08.runtimeconfig.dev.json
+D:\.Net Developer\Assignment\Assignmen_C#\Day08Solution\Day08\bin\Debug\net5.0\Day08.dll
+D:\.Net Developer\Assignment\Assignmen_C#\Day08Solution\Day08\bin\Debug\net5.0\Day08.pdb
+D:\.Net Developer\Assignment\Assignmen_C#\Day08Solution\Day08\obj\Debug\net5.0\Day08.dll
+D:\.Net Developer\Assignment\Assignmen_C#\Day08Solution\Day08\obj\Debug\net5.0\refint\Day08.dll
+D:\.Net Developer\Assignment\Assignmen_C#\Day08Solution\Day08\obj\Debug\net5.0\Day08.pdb
+D:\.Net Developer\Assignment\Assignmen_C#\Day08Solution\Day08\obj\Debug\net5.0\Day08.genruntimeconfig.cache
+D:\.Net Developer\Assignment\Assignmen_C#\Day08Solution\Day08\obj\Debug\net5.0\ref\Day08.dll

@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day07Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D88D4121-EB7B-4E3C-8078-995EFC6258EA}|Day07\\Day07.csproj|d:\\.net developer\\assignment\\assignmen_c#\\day07solution\\day07\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D88D4121-EB7B-4E3C-8078-995EFC6258EA}|Day07\\Day07.csproj|solutionrelative:day07\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D88D4121-EB7B-4E3C-8078-995EFC6258EA}|Day07\\Day07.csproj|d:\\.net developer\\assignment\\assignmen_c#\\day07solution\\day07\\parent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D88D4121-EB7B-4E3C-8078-995EFC6258EA}|Day07\\Day07.csproj|solutionrelative:day07\\parent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D88D4121-EB7B-4E3C-8078-995EFC6258EA}|Day07\\Day07.csproj|d:\\.net developer\\assignment\\assignmen_c#\\day07solution\\day07\\child\u0027.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D88D4121-EB7B-4E3C-8078-995EFC6258EA}|Day07\\Day07.csproj|solutionrelative:day07\\child\u0027.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D88D4121-EB7B-4E3C-8078-995EFC6258EA}|Day07\\Day07.csproj|d:\\.net developer\\assignment\\assignmen_c#\\day07solution\\day07\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D88D4121-EB7B-4E3C-8078-995EFC6258EA}|Day07\\Day07.csproj|solutionrelative:day07\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D88D4121-EB7B-4E3C-8078-995EFC6258EA}|Day07\\Day07.csproj|d:\\.net developer\\assignment\\assignmen_c#\\day07solution\\day07\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D88D4121-EB7B-4E3C-8078-995EFC6258EA}|Day07\\Day07.csproj|solutionrelative:day07\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Child\u0027.cs",
+              "DocumentMoniker": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day07Solution\\Day07\\Child\u0027.cs",
+              "RelativeDocumentMoniker": "Day07\\Child\u0027.cs",
+              "ToolTip": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day07Solution\\Day07\\Child\u0027.cs",
+              "RelativeToolTip": "Day07\\Child\u0027.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wBkAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T22:03:53.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Parent.cs",
+              "DocumentMoniker": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day07Solution\\Day07\\Parent.cs",
+              "RelativeDocumentMoniker": "Day07\\Parent.cs",
+              "ToolTip": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day07Solution\\Day07\\Parent.cs",
+              "RelativeToolTip": "Day07\\Parent.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T22:02:55.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day07Solution\\Day07\\Calculator.cs",
+              "RelativeDocumentMoniker": "Day07\\Calculator.cs",
+              "ToolTip": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day07Solution\\Day07\\Calculator.cs",
+              "RelativeToolTip": "Day07\\Calculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T21:57:31.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Car.cs",
+              "DocumentMoniker": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day07Solution\\Day07\\Car.cs",
+              "RelativeDocumentMoniker": "Day07\\Car.cs",
+              "ToolTip": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day07Solution\\Day07\\Car.cs",
+              "RelativeToolTip": "Day07\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T21:42:17.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day07Solution\\Day07\\Program.cs",
+              "RelativeDocumentMoniker": "Day07\\Program.cs",
+              "ToolTip": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day07Solution\\Day07\\Program.cs*",
+              "RelativeToolTip": "Day07\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T21:41:49.839Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

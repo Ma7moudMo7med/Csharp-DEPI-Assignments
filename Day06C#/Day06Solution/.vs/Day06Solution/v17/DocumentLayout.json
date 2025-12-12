@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day06Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0EA3DB-E606-49CE-AD67-B552BD84DC0D}|Day06\\Day06.csproj|d:\\.net developer\\assignment\\assignmen_c#\\day06solution\\day06\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0EA3DB-E606-49CE-AD67-B552BD84DC0D}|Day06\\Day06.csproj|solutionrelative:day06\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0EA3DB-E606-49CE-AD67-B552BD84DC0D}|Day06\\Day06.csproj|d:\\.net developer\\assignment\\assignmen_c#\\day06solution\\day06\\class4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0EA3DB-E606-49CE-AD67-B552BD84DC0D}|Day06\\Day06.csproj|solutionrelative:day06\\class4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0EA3DB-E606-49CE-AD67-B552BD84DC0D}|Day06\\Day06.csproj|d:\\.net developer\\assignment\\assignmen_c#\\day06solution\\day06\\class3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0EA3DB-E606-49CE-AD67-B552BD84DC0D}|Day06\\Day06.csproj|solutionrelative:day06\\class3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0EA3DB-E606-49CE-AD67-B552BD84DC0D}|Day06\\Day06.csproj|d:\\.net developer\\assignment\\assignmen_c#\\day06solution\\day06\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0EA3DB-E606-49CE-AD67-B552BD84DC0D}|Day06\\Day06.csproj|solutionrelative:day06\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB0EA3DB-E606-49CE-AD67-B552BD84DC0D}|Day06\\Day06.csproj|d:\\.net developer\\assignment\\assignmen_c#\\day06solution\\day06\\class2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB0EA3DB-E606-49CE-AD67-B552BD84DC0D}|Day06\\Day06.csproj|solutionrelative:day06\\class2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class4.cs",
+              "DocumentMoniker": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day06Solution\\Day06\\Class4.cs",
+              "RelativeDocumentMoniker": "Day06\\Class4.cs",
+              "ToolTip": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day06Solution\\Day06\\Class4.cs",
+              "RelativeToolTip": "Day06\\Class4.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T23:03:06.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class3.cs",
+              "DocumentMoniker": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day06Solution\\Day06\\Class3.cs",
+              "RelativeDocumentMoniker": "Day06\\Class3.cs",
+              "ToolTip": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day06Solution\\Day06\\Class3.cs",
+              "RelativeToolTip": "Day06\\Class3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T22:41:08.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Class2.cs",
+              "DocumentMoniker": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day06Solution\\Day06\\Class2.cs",
+              "RelativeDocumentMoniker": "Day06\\Class2.cs",
+              "ToolTip": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day06Solution\\Day06\\Class2.cs",
+              "RelativeToolTip": "Day06\\Class2.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T22:22:17.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day06Solution\\Day06\\Class1.cs",
+              "RelativeDocumentMoniker": "Day06\\Class1.cs",
+              "ToolTip": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day06Solution\\Day06\\Class1.cs",
+              "RelativeToolTip": "Day06\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T22:16:27.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day06Solution\\Day06\\Program.cs",
+              "RelativeDocumentMoniker": "Day06\\Program.cs",
+              "ToolTip": "D:\\.Net Developer\\Assignment\\Assignmen_C#\\Day06Solution\\Day06\\Program.cs",
+              "RelativeToolTip": "Day06\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T22:13:06.583Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

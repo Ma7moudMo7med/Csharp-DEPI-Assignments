@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.Net Developer\\Assignment\\C#ProjectSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FD2CD5-7FBD-4397-91B0-993F8BCD3AF7}|C#Project\\C#Project.csproj|d:\\.net developer\\assignment\\c#projectsolution\\c#project\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FD2CD5-7FBD-4397-91B0-993F8BCD3AF7}|C#Project\\C#Project.csproj|solutionrelative:c#project\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FD2CD5-7FBD-4397-91B0-993F8BCD3AF7}|C#Project\\C#Project.csproj|d:\\.net developer\\assignment\\c#projectsolution\\c#project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FD2CD5-7FBD-4397-91B0-993F8BCD3AF7}|C#Project\\C#Project.csproj|solutionrelative:c#project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FD2CD5-7FBD-4397-91B0-993F8BCD3AF7}|C#Project\\C#Project.csproj|d:\\.net developer\\assignment\\c#projectsolution\\c#project\\exam\\practiceexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FD2CD5-7FBD-4397-91B0-993F8BCD3AF7}|C#Project\\C#Project.csproj|solutionrelative:c#project\\exam\\practiceexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FD2CD5-7FBD-4397-91B0-993F8BCD3AF7}|C#Project\\C#Project.csproj|d:\\.net developer\\assignment\\c#projectsolution\\c#project\\exam\\finalexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FD2CD5-7FBD-4397-91B0-993F8BCD3AF7}|C#Project\\C#Project.csproj|solutionrelative:c#project\\exam\\finalexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FD2CD5-7FBD-4397-91B0-993F8BCD3AF7}|C#Project\\C#Project.csproj|d:\\.net developer\\assignment\\c#projectsolution\\c#project\\question\\chooseallquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FD2CD5-7FBD-4397-91B0-993F8BCD3AF7}|C#Project\\C#Project.csproj|solutionrelative:c#project\\question\\chooseallquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FD2CD5-7FBD-4397-91B0-993F8BCD3AF7}|C#Project\\C#Project.csproj|d:\\.net developer\\assignment\\c#projectsolution\\c#project\\question\\chooseonequestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FD2CD5-7FBD-4397-91B0-993F8BCD3AF7}|C#Project\\C#Project.csproj|solutionrelative:c#project\\question\\chooseonequestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FD2CD5-7FBD-4397-91B0-993F8BCD3AF7}|C#Project\\C#Project.csproj|d:\\.net developer\\assignment\\c#projectsolution\\c#project\\exam\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FD2CD5-7FBD-4397-91B0-993F8BCD3AF7}|C#Project\\C#Project.csproj|solutionrelative:c#project\\exam\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\.Net Developer\\Assignment\\C#ProjectSolution\\C#Project\\Student.cs",
+              "RelativeDocumentMoniker": "C#Project\\Student.cs",
+              "ToolTip": "D:\\.Net Developer\\Assignment\\C#ProjectSolution\\C#Project\\Student.cs",
+              "RelativeToolTip": "C#Project\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T15:00:01.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChooseAllQuestion.cs",
+              "DocumentMoniker": "D:\\.Net Developer\\Assignment\\C#ProjectSolution\\C#Project\\Question\\ChooseAllQuestion.cs",
+              "RelativeDocumentMoniker": "C#Project\\Question\\ChooseAllQuestion.cs",
+              "ToolTip": "D:\\.Net Developer\\Assignment\\C#ProjectSolution\\C#Project\\Question\\ChooseAllQuestion.cs",
+              "RelativeToolTip": "C#Project\\Question\\ChooseAllQuestion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T14:49:02.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChooseOneQuestion.cs",
+              "DocumentMoniker": "D:\\.Net Developer\\Assignment\\C#ProjectSolution\\C#Project\\Question\\ChooseOneQuestion.cs",
+              "RelativeDocumentMoniker": "C#Project\\Question\\ChooseOneQuestion.cs",
+              "ToolTip": "D:\\.Net Developer\\Assignment\\C#ProjectSolution\\C#Project\\Question\\ChooseOneQuestion.cs",
+              "RelativeToolTip": "C#Project\\Question\\ChooseOneQuestion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T14:48:26.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PracticeExam.cs",
+              "DocumentMoniker": "D:\\.Net Developer\\Assignment\\C#ProjectSolution\\C#Project\\Exam\\PracticeExam.cs",
+              "RelativeDocumentMoniker": "C#Project\\Exam\\PracticeExam.cs",
+              "ToolTip": "D:\\.Net Developer\\Assignment\\C#ProjectSolution\\C#Project\\Exam\\PracticeExam.cs",
+              "RelativeToolTip": "C#Project\\Exam\\PracticeExam.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T14:43:56.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FinalExam.cs",
+              "DocumentMoniker": "D:\\.Net Developer\\Assignment\\C#ProjectSolution\\C#Project\\Exam\\FinalExam.cs",
+              "RelativeDocumentMoniker": "C#Project\\Exam\\FinalExam.cs",
+              "ToolTip": "D:\\.Net Developer\\Assignment\\C#ProjectSolution\\C#Project\\Exam\\FinalExam.cs",
+              "RelativeToolTip": "C#Project\\Exam\\FinalExam.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T14:41:03.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Exam.cs",
+              "DocumentMoniker": "D:\\.Net Developer\\Assignment\\C#ProjectSolution\\C#Project\\Exam\\Exam.cs",
+              "RelativeDocumentMoniker": "C#Project\\Exam\\Exam.cs",
+              "ToolTip": "D:\\.Net Developer\\Assignment\\C#ProjectSolution\\C#Project\\Exam\\Exam.cs",
+              "RelativeToolTip": "C#Project\\Exam\\Exam.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T14:15:32.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\.Net Developer\\Assignment\\C#ProjectSolution\\C#Project\\Program.cs",
+              "RelativeDocumentMoniker": "C#Project\\Program.cs",
+              "ToolTip": "D:\\.Net Developer\\Assignment\\C#ProjectSolution\\C#Project\\Program.cs",
+              "RelativeToolTip": "C#Project\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T13:47:35.812Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

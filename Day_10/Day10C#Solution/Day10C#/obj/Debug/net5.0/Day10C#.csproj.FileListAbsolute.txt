@@ -1,0 +1,15 @@
+D:\.Net Developer\Assignment\Assignmen_C#\Day10C#Solution\Day10C#\bin\Debug\net5.0\Day10C#.exe
+D:\.Net Developer\Assignment\Assignmen_C#\Day10C#Solution\Day10C#\bin\Debug\net5.0\Day10C#.deps.json
+D:\.Net Developer\Assignment\Assignmen_C#\Day10C#Solution\Day10C#\bin\Debug\net5.0\Day10C#.runtimeconfig.json
+D:\.Net Developer\Assignment\Assignmen_C#\Day10C#Solution\Day10C#\bin\Debug\net5.0\Day10C#.runtimeconfig.dev.json
+D:\.Net Developer\Assignment\Assignmen_C#\Day10C#Solution\Day10C#\bin\Debug\net5.0\Day10C#.dll
+D:\.Net Developer\Assignment\Assignmen_C#\Day10C#Solution\Day10C#\bin\Debug\net5.0\Day10C#.pdb
+D:\.Net Developer\Assignment\Assignmen_C#\Day10C#Solution\Day10C#\obj\Debug\net5.0\Day10C#.GeneratedMSBuildEditorConfig.editorconfig
+D:\.Net Developer\Assignment\Assignmen_C#\Day10C#Solution\Day10C#\obj\Debug\net5.0\Day10C#.AssemblyInfoInputs.cache
+D:\.Net Developer\Assignment\Assignmen_C#\Day10C#Solution\Day10C#\obj\Debug\net5.0\Day10C#.AssemblyInfo.cs
+D:\.Net Developer\Assignment\Assignmen_C#\Day10C#Solution\Day10C#\obj\Debug\net5.0\Day10C#.csproj.CoreCompileInputs.cache
+D:\.Net Developer\Assignment\Assignmen_C#\Day10C#Solution\Day10C#\obj\Debug\net5.0\Day10C#.dll
+D:\.Net Developer\Assignment\Assignmen_C#\Day10C#Solution\Day10C#\obj\Debug\net5.0\refint\Day10C#.dll
+D:\.Net Developer\Assignment\Assignmen_C#\Day10C#Solution\Day10C#\obj\Debug\net5.0\Day10C#.pdb
+D:\.Net Developer\Assignment\Assignmen_C#\Day10C#Solution\Day10C#\obj\Debug\net5.0\Day10C#.genruntimeconfig.cache
+D:\.Net Developer\Assignment\Assignmen_C#\Day10C#Solution\Day10C#\obj\Debug\net5.0\ref\Day10C#.dll

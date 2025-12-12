@@ -1,0 +1,4 @@
+2 + 2 = 4 ?: Math Basics (2 Marks) 
+2 + 2 = 4 ?: Math Basics (2 Marks) 
+What is 5 * 3 ?: Multiplication (3 Marks) 
+Which are prime numbers?: Prime Check (5 Marks) 
